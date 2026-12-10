@@ -67,6 +67,42 @@ export default function CaseStudies({ embedded = false }) {
         </div>
 
         <div className="portfolio-lab-stack">
+          <article className="portfolio-lab-feature">
+            <div className="portfolio-lab-visual" aria-hidden="true">
+              <div className="portfolio-lab-windowbar">
+                <span /><span /><span /><strong>ui-design-motion-lab</strong>
+              </div>
+              <div className="portfolio-lab-demo-grid">
+                <div className="portfolio-lab-demo"><span>Hero</span></div>
+                <div className="portfolio-lab-demo"><span>Motion</span></div>
+                <div className="portfolio-lab-demo"><span>UX</span></div>
+                <div className="portfolio-lab-demo"><span>Carousel</span></div>
+              </div>
+            </div>
+            <div className="portfolio-lab-content">
+              <div className="portfolio-lab-status">
+                <span>Interactive Design Lab</span>
+                <span>57 Demonstrations</span>
+              </div>
+              <h4>UI Design &amp; Motion Lab</h4>
+              <p>
+                Explore interface aesthetics, motion, hero designs, reusable
+                website patterns, outcome-oriented UX experiments and interactive
+                carousel storytelling through responsive, hands-on demonstrations.
+              </p>
+              <div className="portfolio-lab-tags" aria-label="UI Design and Motion Lab topics">
+                {["UI Design", "UX", "Motion", "CSS", "JavaScript", "Accessibility"].map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
+              <div className="portfolio-lab-actions">
+                <a className="case-study-primary-link" href="https://ommanish.github.io/ui-design-motion-lab/" target="_blank" rel="noopener noreferrer">
+                  Explore Design &amp; Motion Lab <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
           <article className="portfolio-lab-feature portfolio-lab-feature--motion">
             <div className="portfolio-lab-visual portfolio-lab-visual--motion" aria-hidden="true">
               <div className="portfolio-lab-windowbar">
