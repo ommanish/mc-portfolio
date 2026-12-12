@@ -67,39 +67,60 @@ export default function CaseStudies({ embedded = false }) {
         </div>
 
         <div className="portfolio-lab-stack">
-          <article className="portfolio-lab-feature">
-            <div className="portfolio-lab-visual" aria-hidden="true">
-              <div className="portfolio-lab-windowbar">
-                <span /><span /><span /><strong>template-studio</strong>
+          <article className="portfolio-lab-feature portfolio-lab-feature--studio">
+            <div className="portfolio-lab-visual portfolio-studio-visual">
+              <div className="portfolio-lab-windowbar" aria-hidden="true">
+                <span /><span /><span /><strong>template-studio / collection</strong>
               </div>
-              <div className="portfolio-lab-demo-grid">
-                <div className="portfolio-lab-demo"><span>Business</span></div>
-                <div className="portfolio-lab-demo"><span>Commerce</span></div>
-                <div className="portfolio-lab-demo"><span>CRM</span></div>
-                <div className="portfolio-lab-demo"><span>AI</span></div>
+              <div className="portfolio-studio-gallery">
+                <div className="portfolio-studio-gallery-heading">
+                  <span>Selected websites</span>
+                  <span>01 — 03 / 06</span>
+                </div>
+                <figure className="portfolio-studio-shot portfolio-studio-shot--hero">
+                  <img src="/case-studies/images/template-studio/nova-ai.jpg" alt="Nova AI website with a violet-accented headline and AI workspace" width="1280" height="900" loading="lazy" decoding="async" />
+                  <figcaption><strong>Nova AI</strong><span>AI &amp; Agents</span></figcaption>
+                </figure>
+                <div className="portfolio-studio-secondary">
+                  <figure className="portfolio-studio-shot">
+                    <img src="/case-studies/images/template-studio/relay-crm.jpg" alt="Relay CRM website with a sales pipeline dashboard" width="1280" height="900" loading="lazy" decoding="async" />
+                    <figcaption><strong>Relay CRM</strong><span>Enterprise SaaS</span></figcaption>
+                  </figure>
+                  <figure className="portfolio-studio-shot">
+                    <img src="/case-studies/images/template-studio/form-and-field.jpg" alt="Form and Field website showcasing home and lifestyle products" width="1280" height="900" loading="lazy" decoding="async" />
+                    <figcaption><strong>Form &amp; Field</strong><span>E-commerce</span></figcaption>
+                  </figure>
+                </div>
               </div>
             </div>
-            <div className="portfolio-lab-content">
-              <div className="portfolio-lab-status">
-                <span>Website Template Marketplace</span>
-                <span>6 Templates · 24 Pages</span>
+            <div className="portfolio-lab-content portfolio-studio-content">
+              <div className="portfolio-lab-status portfolio-studio-status">
+                <span>Original website collection</span>
+                <span>V02 / Live</span>
               </div>
               <h4>Template Studio</h4>
+              <p className="portfolio-studio-tagline">Complete websites. <span>Ready to explore.</span></p>
               <p>
-                Browse complete, original website templates for businesses, online
-                stores, restaurants, schools, CRM platforms and AI products.
-                Explore interactive desktop and mobile previews, then download
-                editable HTML, CSS and JavaScript packages.
+                From enterprise CRM and AI products to online stores, restaurants,
+                schools and business websites. Explore distinct, fully designed
+                experiences, preview them on different devices and download the
+                editable source packages.
               </p>
+              <dl className="portfolio-studio-metrics">
+                <div><dt>Templates</dt><dd>06</dd></div>
+                <div><dt>Pages</dt><dd>24</dd></div>
+                <div><dt>Downloads</dt><dd>06</dd></div>
+              </dl>
               <div className="portfolio-lab-tags" aria-label="Template Studio topics">
-                {["Web Design", "Templates", "UX", "CRM", "AI", "Responsive"].map((tag) => (
+                {["Business", "E-commerce", "Restaurants", "Education", "CRM", "AI"].map((tag) => (
                   <span key={tag}>{tag}</span>
                 ))}
               </div>
-              <div className="portfolio-lab-actions">
-                <a className="case-study-primary-link" href="https://ommanish.github.io/template-studio/" target="_blank" rel="noopener noreferrer">
+              <div className="portfolio-lab-actions portfolio-studio-actions">
+                <a className="case-study-primary-link portfolio-studio-cta" href="https://ommanish.github.io/template-studio/" target="_blank" rel="noopener noreferrer">
                   Explore Template Studio <span aria-hidden="true">↗</span>
                 </a>
+                <small>Live previews · HTML, CSS &amp; JS</small>
               </div>
             </div>
           </article>

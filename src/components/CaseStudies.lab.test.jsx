@@ -60,3 +60,13 @@ test("Template Studio links to the approved marketplace without replacing existi
   expect(container.querySelectorAll(".portfolio-lab-feature")).toHaveLength(4);
   expect(container.querySelectorAll(".case-study-preview-card")).toHaveLength(9);
 });
+
+test("Template Studio showcases real website screenshots and release metrics", () => {
+  render(<CaseStudies />);
+  expect(screen.getByRole("img", { name: /nova ai website/i })).toHaveAttribute("src", "/case-studies/images/template-studio/nova-ai.jpg");
+  expect(screen.getByRole("img", { name: /relay crm website/i })).toHaveAttribute("src", "/case-studies/images/template-studio/relay-crm.jpg");
+  expect(screen.getByRole("img", { name: /form and field website/i })).toHaveAttribute("src", "/case-studies/images/template-studio/form-and-field.jpg");
+  const card = screen.getByRole("heading", { name: "Template Studio" }).closest("article");
+  expect(card.querySelector("dl")).toHaveTextContent("Templates06Pages24Downloads06");
+  expect(card.querySelector(".portfolio-studio-cta")).toHaveAttribute("href", "https://ommanish.github.io/template-studio/");
+});
