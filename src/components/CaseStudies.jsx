@@ -70,6 +70,43 @@ export default function CaseStudies({ embedded = false }) {
           <article className="portfolio-lab-feature">
             <div className="portfolio-lab-visual" aria-hidden="true">
               <div className="portfolio-lab-windowbar">
+                <span /><span /><span /><strong>template-studio</strong>
+              </div>
+              <div className="portfolio-lab-demo-grid">
+                <div className="portfolio-lab-demo"><span>Business</span></div>
+                <div className="portfolio-lab-demo"><span>Commerce</span></div>
+                <div className="portfolio-lab-demo"><span>CRM</span></div>
+                <div className="portfolio-lab-demo"><span>AI</span></div>
+              </div>
+            </div>
+            <div className="portfolio-lab-content">
+              <div className="portfolio-lab-status">
+                <span>Website Template Marketplace</span>
+                <span>6 Templates · 24 Pages</span>
+              </div>
+              <h4>Template Studio</h4>
+              <p>
+                Browse complete, original website templates for businesses, online
+                stores, restaurants, schools, CRM platforms and AI products.
+                Explore interactive desktop and mobile previews, then download
+                editable HTML, CSS and JavaScript packages.
+              </p>
+              <div className="portfolio-lab-tags" aria-label="Template Studio topics">
+                {["Web Design", "Templates", "UX", "CRM", "AI", "Responsive"].map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
+              <div className="portfolio-lab-actions">
+                <a className="case-study-primary-link" href="https://ommanish.github.io/template-studio/" target="_blank" rel="noopener noreferrer">
+                  Explore Template Studio <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article className="portfolio-lab-feature">
+            <div className="portfolio-lab-visual" aria-hidden="true">
+              <div className="portfolio-lab-windowbar">
                 <span /><span /><span /><strong>ui-design-motion-lab</strong>
               </div>
               <div className="portfolio-lab-demo-grid">

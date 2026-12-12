@@ -46,3 +46,17 @@ test("CSS Practical Lab stays separate from the nine case studies", () => {
   expect(container.querySelector("#lab.portfolio-lab-section")).toBeInTheDocument();
   expect(screen.getByText(/labs & open source/i)).toBeInTheDocument();
 });
+
+test("Template Studio links to the approved marketplace without replacing existing labs", () => {
+  const { container } = render(<CaseStudies />);
+  expect(screen.getByRole("heading", { name: "Template Studio" })).toBeInTheDocument();
+  const studio = screen.getByRole("link", { name: /explore template studio/i });
+  expect(studio).toHaveAttribute("href", "https://ommanish.github.io/template-studio/");
+  expect(studio).toHaveAttribute("target", "_blank");
+  expect(studio).toHaveAttribute("rel", expect.stringContaining("noopener"));
+  expect(screen.getByRole("link", { name: /explore design & motion lab/i })).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: /explore motion library/i })).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: /explore live lab/i })).toBeInTheDocument();
+  expect(container.querySelectorAll(".portfolio-lab-feature")).toHaveLength(4);
+  expect(container.querySelectorAll(".case-study-preview-card")).toHaveLength(9);
+});
